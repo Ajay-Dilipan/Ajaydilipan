@@ -1,6 +1,6 @@
 Hi there, I'm Ajay Dilipan! 👋
 🚀 Cloud Operations Engineer | AWS Solutions Architect Associate
-I'm a passionate Cloud and DevOps Engineer with 3+ years of hands-on experience building, managing, and optimizing AWS infrastructure for fast-paced web applications. I specialize in infrastructure automation, containerization, and ensuring high availability and security of cloud environments.
+I'm a passionate Cloud and DevOps Engineer with 4+ years of hands-on experience building, managing, and optimizing AWS infrastructure for fast-paced web applications. I specialize in infrastructure automation, containerization, and ensuring high availability and security of cloud environments.
 💼 What I Do
 
 ☁️ Design and deploy secure, scalable AWS infrastructure
